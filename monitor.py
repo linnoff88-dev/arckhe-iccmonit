@@ -1382,7 +1382,7 @@ class ChatPane(Vertical):
             log.write("  [yellow]geral[/]   responde sobre todas as sessões (estado do painel)")
             log.write("  [yellow]focado[/]  responde sobre UMA sessêo (transcript carregado, read-only)")
             log.write("")
-            log.write("[bold]docs[/]  [dim]https://github.com/linnoff88-dev/iccmonit[/]")
+            log.write("[bold]docs[/]  [dim]https://github.com/linnoff88-dev/arckhe-iccmonit[/]")
         elif cmd == "/diag":
             log.write("[bold magenta]── diagnóstico do painel ──[/]")
             for line in diagnose_panel(self._sessions, self._quota):

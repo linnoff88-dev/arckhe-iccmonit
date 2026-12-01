@@ -32,7 +32,7 @@ pip install textual-serve --break-system-packages               # web
 ## Arquitetura
 
 ```
-iccmonit/
+arckhe-iccmonit/
 ├── monitor.py     # TUI principal (Textual)
 ├── config.json    # thresholds de cor e alertas — editável sem tocar no código
 └── docs/
