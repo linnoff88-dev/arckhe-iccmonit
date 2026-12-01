@@ -1,4 +1,4 @@
-[![arckhe-iccmonit — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-iccmonit/)
+[![arckhe-iccmonit — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-iccmonit/guia/index.html)
 
 # iccmonit — ARCKHÉ AI Claude Monitor
 
