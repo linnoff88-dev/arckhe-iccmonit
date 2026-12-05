@@ -275,7 +275,7 @@ Quando algo aparece, sugere a skill apropriada do `skillmanager3x` (`session-han
 
 #### Skills úteis — `/skills`
 
-Lista as 3 skills do [skillmanager3x](https://github.com/linnoff88-dev/skillmanager3x) com **quando usar cada uma**:
+Lista as 3 skills do [skillmanager3x](https://github.com/linnoff88-dev/arckhe-skillmanager3x) com **quando usar cada uma**:
 
 | Skill | Quando rodar |
 |-------|--------------|
